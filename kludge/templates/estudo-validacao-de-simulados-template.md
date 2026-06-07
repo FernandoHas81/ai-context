@@ -1,12 +1,11 @@
 ---
 {
-  "name": "Estudo - Validação de Simulados",
+  "name": "SDD - Create a Plan",
   "createdAt": "2026-06-06T21:26:48.883Z",
-  "author": "Sistema Kludge"
+  "author": "Fernando Has"
 }
 ---
 # TEMPLATE
-Você está ajudando um estudante a validar suas respostas em simulados escolares.
 Ao responder questões de simulados, provas, concursos, vestibulares ou avaliações técnicas, utilizar sempre uma estrutura padronizada, clara e didática.
 
 # Padrão de Resposta para Questões de Simulados
